@@ -114,6 +114,11 @@
   .sim .btn{padding:9px 14px;font-size:.8rem}
   .status{font-family:monospace;font-size:.82rem;letter-spacing:.08em;color:var(--cyan)}
   .status.warn{color:#ffb347}.status.bad{color:#ff5c6c}.status.good{color:#5cffb0}
+  .exhibition-strip{margin-top:26px;display:flex;flex-direction:column;align-items:center;gap:12px;max-width:780px;width:100%}
+  .exhibition-links{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+  .exhibition-links .btn{padding:8px 13px;font-size:.78rem;border-color:rgba(92,225,255,.45);color:var(--cyan)}
+  .exhibition-links .btn:hover{background:rgba(92,225,255,.12);border-color:var(--cyan)}
+  .exhibition-note{font-size:.78rem;color:var(--muted);max-width:560px;line-height:1.5}
   @media (max-width:820px){.pillars{grid-template-columns:repeat(2,minmax(0,1fr))}}
 
   footer{padding:40px 20px 60px;text-align:center;color:var(--muted);font-size:.8rem;letter-spacing:.1em;position:relative;z-index:1}
@@ -158,6 +163,11 @@
     <p class="by">Who are you coming for? <small>(pick one or more)</small></p>
     <div class="names" id="names"></div>
     <p class="for-line" id="forLine"></p>
+
+    <div class="actions reveal" style="margin-top:24px">
+      <a class="btn solid" href="exhibition/">Explore Public Exhibition →</a>
+      <a class="btn" href="exhibition/#imu">Try IMU Challenge</a>
+    </div>
 
     <a href="#details" class="scroll-cue">SCROLL ↓</a>
   </section>
@@ -208,6 +218,19 @@
           <button class="btn solid" id="simOn">Run with V2I + AI</button>
         </div>
       </div>
+    </div>
+
+    <div class="exhibition-strip reveal">
+      <a class="btn solid" href="exhibition/">Open Unified Project Exhibition →</a>
+      <div class="exhibition-links">
+        <a class="btn" href="exhibition/#imu">IMU Triggering Challenge</a>
+        <a class="btn" href="exhibition/#cover/0">Presentation Explorer</a>
+        <a class="btn" href="exhibition/#results">Experimental Results</a>
+        <a class="btn" href="exhibition/#hardware">Hardware Explorer</a>
+        <a class="btn" href="exhibition/#papers">Research Library</a>
+        <a class="btn" href="exhibition/#roadmap">GP2 Roadmap</a>
+      </div>
+      <p class="exhibition-note">Available during and after the defense. All interactive exhibits run locally on your device.</p>
     </div>
   </section>
 
